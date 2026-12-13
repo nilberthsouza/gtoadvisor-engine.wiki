@@ -19,7 +19,7 @@ Get-Content -Raw contract\examples\solve.preflop.request.json | cargo run --rele
   is an approximation, not a GTO solution.
 - `status`, `pause`, `resume` and `cancel` are not implemented yet.
 - Postflop: a `dry_run` request validates a spot, hashes it and estimates the tree and memory.
-  Solving flop, turn and river spots arrives with PR 77; see [Postflop solver](Postflop-solver).
+  Flop, turn and river spots can also be solved; see [Postflop solver](Postflop-solver).
 
 ## Postflop dry run and presets
 

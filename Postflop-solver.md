@@ -1,7 +1,6 @@
 # Postflop solver
 
-In review ([PR 77](https://github.com/nilberthsouza/gtoadvisor-engine/pull/77)). Heads-up flop,
-turn and river spots.
+Heads-up flop, turn and river spots ([PR 77](https://github.com/nilberthsouza/gtoadvisor-engine/pull/77)).
 
 ```sh
 cargo run --release -p engine-cli < contract/examples/solve.postflop.request.json

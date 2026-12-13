@@ -17,7 +17,7 @@ not connected to the solver yet.
 | M00 to M04: foundation, poker core, hand evaluation, equity, preflop model | done |
 | M05: preflop solver (heads-up) | usable from the CLI, some gaps still tracked in issues |
 | M06: postflop model | done ([PR 73](https://github.com/nilberthsouza/gtoadvisor-engine/pull/73), [PR 74](https://github.com/nilberthsouza/gtoadvisor-engine/pull/74)) |
-| M07: postflop solver (heads-up) | implemented, in review ([PR 77](https://github.com/nilberthsouza/gtoadvisor-engine/pull/77)) |
+| M07: postflop solver (heads-up) | done ([PR 77](https://github.com/nilberthsouza/gtoadvisor-engine/pull/77)) |
 | M08 and M09: optimisation, resumable jobs | not started |
 
 The reference documentation is in the repository's `docs/` folder and `feature-log/FEATURES.md`.
