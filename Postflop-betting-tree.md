@@ -1,8 +1,8 @@
 # Postflop betting tree
 
 `game_tree::build_postflop_tree(&PostflopConfig)` lists every betting line of a heads-up spot that
-starts on the flop, turn or river. It holds no strategy and no hands, and it is not exposed in the
-CLI yet. Added in [PR 73](https://github.com/nilberthsouza/gtoadvisor-engine/pull/73).
+starts on the flop, turn or river. It holds no strategy and no hands. The CLI exposes it only as a
+dry run. Added in [PR 73](https://github.com/nilberthsouza/gtoadvisor-engine/pull/73).
 
 ## Configuration
 Nothing is defaulted.
@@ -44,11 +44,16 @@ will still need separate strategies for each run-out.
 - `payoffs(winner)` is relative to the start of the spot: the winner takes the pot less rake, a tie
   halves it, and each player loses what they added.
 
+## Around the tree (PR 74)
+- Equivalent turn and river cards are collapsed by suit isomorphism; a seeded sample can be drawn.
+- OOP and IP ranges have the board removed and are updated card by card.
+- Optional rules add all-in at low stack-to-pot ratios and merge close sizes.
+- Presets: single raised, 3-bet and 4-bet pots, and small, standard, large and geometric sizing.
+- A `dry_run` request gives a canonical form, a hash and a size and memory estimate.
+
 ## Not there yet
-Suit isomorphism and run-out sampling, ranges, pot presets and SPR input, merging of close sizes,
-configuration hash and memory estimate. See the
-[M06 issues](https://github.com/nilberthsouza/gtoadvisor-engine/milestone/7). The preflop tree still
-rakes uncalled chips on folds ([issue 72](https://github.com/nilberthsouza/gtoadvisor-engine/issues/72)).
+Nothing is solved postflop (milestone 7). The memory figure is an upper bound and has not been
+compared with a real solve.
 
 ## How it was checked
 14 tests: trees counted by hand (river 9 nodes, flop 117 with half-pot bets and no raises), run-out

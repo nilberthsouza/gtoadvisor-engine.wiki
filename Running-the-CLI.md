@@ -18,7 +18,15 @@ Get-Content -Raw contract\examples\solve.preflop.request.json | cargo run --rele
 - The result says how hands that reach the flop were valued (`leaf_model`: raw equity share). That
   is an approximation, not a GTO solution.
 - `status`, `pause`, `resume` and `cancel` are not implemented yet.
-- Postflop spots cannot be solved yet.
+- Postflop spots cannot be solved yet, but a `dry_run` request validates one, hashes it and
+  estimates the tree and memory (PR 74).
+
+## Postflop dry run and presets
+
+```sh
+cargo run --release -p engine-cli < contract/examples/solve.postflop.dry_run.request.json
+cargo run --release -p engine-cli -- preset standard srp 100
+```
 
 No field of a `solve` request has a default. The full contract, limits and error codes are in
 `docs/API_CONTRACT.md`; the schemas are in `contract/v1/`.
