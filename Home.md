@@ -15,8 +15,15 @@ not connected to the solver yet.
 |---|---|
 | M00 to M04: foundation, poker core, hand evaluation, equity, preflop model | done |
 | M05: preflop solver (heads-up) | usable from the CLI, some gaps still tracked in issues |
-| M06: postflop model | tree merged ([PR 73](https://github.com/nilberthsouza/gtoadvisor-engine/pull/73)); the rest in [PR 74](https://github.com/nilberthsouza/gtoadvisor-engine/pull/74) |
+| M06: postflop model | done ([PR 73](https://github.com/nilberthsouza/gtoadvisor-engine/pull/73), [PR 74](https://github.com/nilberthsouza/gtoadvisor-engine/pull/74)) |
 | M07 to M09: postflop solver, optimisation, resumable jobs | not started |
 
 The reference documentation is in the repository's `docs/` folder and `feature-log/FEATURES.md`.
 A finished run is not a converged solution, and equity is not GTO.
+
+## Memory on weaker machines (planned)
+Solving a flop spot can need several GB. The plan is 32-bit storage in M07, compression in M08
+([issue 40](https://github.com/nilberthsouza/gtoadvisor-engine/issues/40)) and, only if needed,
+paging to disk ([issue 76](https://github.com/nilberthsouza/gtoadvisor-engine/issues/76)). It does
+not affect development of the engine. Details: `docs/SIMULATION_ROADMAP.md`
+([PR 75](https://github.com/nilberthsouza/gtoadvisor-engine/pull/75)).
