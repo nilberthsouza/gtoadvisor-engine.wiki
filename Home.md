@@ -25,9 +25,8 @@ The reference documentation is in the repository's `docs/` folder and `feature-l
 A finished run is not a converged solution, and equity is not GTO.
 
 ## Memory on weaker machines (planned)
-Solving a flop spot can need several GB. 32-bit storage is done (M07), 16-bit storage and card buckets are in review (M08); see
-[Postflop solver](Postflop-solver). Still open: 
-([issue 40](https://github.com/nilberthsouza/gtoadvisor-engine/issues/40)) and, only if needed,
+Solving a flop spot can need several GB. 32-bit storage is done (M07); 16-bit storage and card
+buckets are in review (M08), see [Postflop solver](Postflop-solver). Still open, only if needed:
 paging to disk ([issue 76](https://github.com/nilberthsouza/gtoadvisor-engine/issues/76)). It does
 not affect development of the engine. Details: `docs/SIMULATION_ROADMAP.md`
 ([PR 75](https://github.com/nilberthsouza/gtoadvisor-engine/pull/75)).
