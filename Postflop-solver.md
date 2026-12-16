@@ -13,7 +13,7 @@ cargo run --release -p engine-cli < contract/examples/solve.postflop.request.jso
   `{"path": ["check", "check", "deal:Kc", "check"], "ev": true}`.
 - `configuration.batch` solves a set of boards or sweeps stack, rake or bet sizes.
 - Full run-outs, no pause or resume yet. Wide flop spots can take gigabytes and hours.
-- In review (M08): all cores by default (`threads`), 16-bit storage (`precision: compact`) and
+- Done (M08, merged): all cores by default (`threads`), 16-bit storage (`precision: compact`) and
   card buckets (`card_buckets`).
 
 Design, verification and limits: `docs/POSTFLOP_SOLVER.md`.
